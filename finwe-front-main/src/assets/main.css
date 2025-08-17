@@ -1,0 +1,10 @@
+html,
+body,
+#app,
+.v-application {
+  height: 100%;
+  margin: 0;
+  background: #F7F7F8 !important;
+  user-select: none;
+  -webkit-user-drag: none;
+}
